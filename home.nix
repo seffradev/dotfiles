@@ -309,7 +309,7 @@ in
       accounts = {
         stsf = {
           enable = true;
-          primary = false;
+          primary = true;
           neomutt.enable = true;
           mbsync = {
             enable = true;
