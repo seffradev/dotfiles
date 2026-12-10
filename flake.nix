@@ -90,6 +90,29 @@
               }
             ];
           };
+
+        omen =
+          let
+            specialArgs = { inherit inputs; };
+          in
+          nixpkgs.lib.nixosSystem {
+            inherit specialArgs;
+            modules = [
+              nur.modules.nixos.default
+              stylix.nixosModules.stylix
+              ./configuration.nix
+              ./omen
+
+              home-manager.nixosModules.home-manager
+              {
+                home-manager.useGlobalPkgs = true;
+                home-manager.useUserPackages = true;
+
+                home-manager.extraSpecialArgs = inputs // specialArgs;
+                home-manager.users.ha = import ./home.nix;
+              }
+            ];
+          };
       };
     };
 }
