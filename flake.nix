@@ -63,7 +63,7 @@
                 home-manager.useUserPackages = true;
 
                 home-manager.extraSpecialArgs = inputs // specialArgs;
-                home-manager.users.ha = import ./home.nix;
+                home-manager.users.ha = import ./tpt14-g3/home.nix;
               }
             ];
           };
@@ -86,7 +86,7 @@
                 home-manager.useUserPackages = true;
 
                 home-manager.extraSpecialArgs = inputs // specialArgs;
-                home-manager.users.ha = import ./home.nix;
+                home-manager.users.ha = import ./tpt14-g5/home.nix;
               }
             ];
           };
@@ -109,7 +109,7 @@
                 home-manager.useUserPackages = true;
 
                 home-manager.extraSpecialArgs = inputs // specialArgs;
-                home-manager.users.ha = import ./home.nix;
+                home-manager.users.ha = import ./seffradev/home.nix;
               }
             ];
           };
@@ -132,7 +132,7 @@
                 home-manager.useUserPackages = true;
 
                 home-manager.extraSpecialArgs = inputs // specialArgs;
-                home-manager.users.ha = import ./home.nix;
+                home-manager.users.ha = import ./omen/home.nix;
               }
             ];
           };
