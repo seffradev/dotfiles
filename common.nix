@@ -113,6 +113,7 @@ in
       hyprpicker
       hyprsunset
       hyprpicker
+      hyprshot
 
       dunst
 
