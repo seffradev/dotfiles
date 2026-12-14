@@ -101,8 +101,6 @@ in
 
       waybar
 
-      rofi
-      rofi-calc
       rofimoji
       libqalculate
 
@@ -353,6 +351,13 @@ in
   };
 
   programs = {
+    rofi = {
+      enable = true;
+      plugins = with pkgs; [
+        rofi-calc
+      ];
+    };
+
     pandoc = {
       enable = true;
     };
