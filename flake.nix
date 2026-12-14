@@ -68,6 +68,29 @@
             ];
           };
 
+        tpt14-g5 =
+          let
+            specialArgs = { inherit inputs; };
+          in
+          nixpkgs.lib.nixosSystem {
+            inherit specialArgs;
+            modules = [
+              nur.modules.nixos.default
+              stylix.nixosModules.stylix
+              ./configuration.nix
+              ./tpt14-g5
+
+              home-manager.nixosModules.home-manager
+              {
+                home-manager.useGlobalPkgs = true;
+                home-manager.useUserPackages = true;
+
+                home-manager.extraSpecialArgs = inputs // specialArgs;
+                home-manager.users.ha = import ./home.nix;
+              }
+            ];
+          };
+
         seffradev =
           let
             specialArgs = { inherit inputs; };
