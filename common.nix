@@ -643,7 +643,14 @@ in
           Port = 22;
         };
 
-        tmux = lib.hm.dag.entryAfter [ "seffradev" "debian-8gb-hel1-1" ] {
+        omen = {
+          header = "Host omen omen-tmux";
+          HostName = "10.10.10.166";
+          User = "ha";
+          Port = 22;
+        };
+
+        tmux = lib.hm.dag.entryAfter [ "seffradev" "omen" "debian-8gb-hel1-1" ] {
           header = "Host *-tmux";
           RequestTTY = "yes";
           RemoteCommand = "command -v tmux >/dev/null 2>&1 && exec tmux new-session -A -s main || exec $SHELL -l";
@@ -653,6 +660,7 @@ in
           lib.hm.dag.entryAfter
             [
               "seffradev"
+              "omen"
               "skutt"
               "skutt-filter"
               "debian-8gb-hel1-1"
