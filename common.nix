@@ -77,7 +77,6 @@ in
       rebuild = "sudo -H -E nixos-rebuild switch --flake .";
       update = "nix flake update";
       develop = "nix develop --command $SHELL";
-      lg = "lazygit";
     };
 
     sessionVariables = {
@@ -138,7 +137,6 @@ in
 
       gh
       glab
-      lazygit
       onefetch
       gnumake
       neovim
