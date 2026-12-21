@@ -545,6 +545,11 @@ in
 
     git = {
       enable = true;
+      signing = {
+        key = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIf0lvauxhZ0c8IeB2Gb1QFGNaacNA9z8c0Y2CJDLIXO";
+        allowedSigners = "hampus@seffra.dev ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIf0lvauxhZ0c8IeB2Gb1QFGNaacNA9z8c0Y2CJDLIXO";
+        signByDefault = true;
+      };
       settings = {
         core.pager = "delta";
         interactive.diffFilter = "delta --color-only";
