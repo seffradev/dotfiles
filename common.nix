@@ -147,7 +147,6 @@ in
       nixfmt
       nil
       emmylua-ls
-      tinymist
       pyright
       ruff
       cmake-language-server
@@ -156,6 +155,8 @@ in
       delta
 
       tracy
+      tinymist
+      typst
 
       discord
 
@@ -176,7 +177,6 @@ in
       wget
       glow
 
-      typst
 
       simple-scan
       termshark
