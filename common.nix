@@ -156,8 +156,6 @@ in
       delta
 
       tracy
-      termshark
-      wireshark
 
       discord
 
@@ -181,11 +179,12 @@ in
       typst
 
       simple-scan
+      termshark
 
       (writeShellScriptBin "sniff" ''
         set -x
         FILTER="''${@:2}"
-        ssh $1 -T "tshark -w - $FILTER" | wireshark -k -i -
+        ssh $1 -T "tshark -w - $FILTER" | termshark -i -
       '')
 
       (pkgs.wrapFirefox
