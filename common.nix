@@ -91,7 +91,6 @@ in
     };
 
     packages = with pkgs; [
-      python3
       grim
       slurp
 
@@ -101,7 +100,6 @@ in
       waybar
 
       rofimoji
-      libqalculate
 
       hypridle
       hyprlock
@@ -120,11 +118,9 @@ in
 
       imv
 
-      abcde
       amberol
       spotify
       pavucontrol
-      picard
       playerctl
       pulsemixer
 
@@ -135,10 +131,6 @@ in
       hunspellDicts.en_US
       hunspellDicts.sv_SE
 
-      gh
-      glab
-      onefetch
-      gnumake
       neovim
       harper
       typos
@@ -147,20 +139,11 @@ in
       nixfmt
       nil
       emmylua-ls
-      pyright
-      ruff
-      cmake-language-server
       tree-sitter
-      git-filter-repo
-      delta
-
-      tracy
       tinymist
       typst
 
       discord
-
-      pcloud
 
       bluetuith
       rfc
@@ -172,13 +155,8 @@ in
       yazi
       just
       btop
-      cloc
-      yq
       wget
-      glow
 
-
-      simple-scan
       termshark
 
       (writeShellScriptBin "sniff" ''
